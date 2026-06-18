@@ -730,7 +730,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
    ============================================================ */
 @media (max-width: 1000px) {
   .hero__grid { grid-template-columns: 1fr; }
-  .hero__media { order: -1; max-width: 480px; }
+  /* keep headline + copy first; media follows below on stacked layouts */
+  .hero__media { max-width: 520px; }
   .cards { grid-template-columns: 1fr; }
   .card { min-height: 0; }
   .phase1__intro,
