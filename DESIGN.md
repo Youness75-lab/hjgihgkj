@@ -1,57 +1,56 @@
-# AQLUMA — Design System
+# Xperience Hub — Design System
 
-## Theme
-
-Three "rooms" the visitor walks through, framed by a neutral off-white shell:
-
-1. **Briefing Parents** — warm clay room (`--aqluma-warm` base, clay accents, domestic calm)
-2. **Musée des Erreurs IA** — dark ink room (`--aqluma-museum` base, warm spotlight, elegant forensic, never scary)
-3. **Studio** — light stone room (`--aqluma-offwhite` base, natural top light, disciplined creation)
-
-Corridor panels blend one room's exact base color into the next (no seams: keep panel-edge colors flat and matching).
+A calm, confident, expensive editorial system inspired by the Orchid Framer template — its *system*, not its content. Warm stone neutrals, oversized serif headlines, generous whitespace, one restrained clay accent.
 
 ## Color tokens (`styles.css :root`)
 
 | Token | Value | Role |
 |---|---|---|
-| `--aqluma-offwhite` | `#F7F4EF` | page base, light room, text on dark |
-| `--aqluma-ink` | `#111417` | primary text, hover states |
-| `--aqluma-clay` | `#C9612E` | brand accent (large text / objects only — 4.2:1 on dark) |
-| `--aqluma-clay-dark` | `#8F3E22` | buttons, text accents on light (≥6:1), cohort block bg |
-| `--aqluma-warm` | `#E7D3BE` | warm room base, accents on dark |
-| `--aqluma-museum` | `#0F1417` | dark room base, final CTA |
-| `--aqluma-stone` | `#8A857E` | decorative hairlines/objects only (not body text) |
-| `--aqluma-muted` | `#6F6A63` | secondary text on off-white (4.7:1) |
+| `--bg` | `#F4F1EC` | warm off-white / stone page base |
+| `--surface` | `#EBE6DD` | soft muted grey-beige secondary surface (alternating sections, cards) |
+| `--surface-2` | `#E3DDD2` | deeper neutral surface |
+| `--ink` | `#1A1A1A` | near-black charcoal text, solid buttons, dark panel |
+| `--ink-soft` | `#44413C` | body copy |
+| `--ink-mute` | `#7C776E` | captions, trust lines |
+| `--line` / `--line-strong` | `#DAD3C7` / `#C9C0B1` | hairline borders |
+| `--accent` / `--accent-deep` | `#A85F43` / `#8F4D34` | the single restrained clay accent — eyebrows, ticks, link underlines, FAQ icon |
+| `--dark` / `--dark-soft` | `#1A1A1A` / `#C9C3B8` | final CTA + footer panel and its secondary text |
 
-Derived, contrast-checked: `--ink-soft #3F3B35` (secondary on light), `--light-soft #CDC7BE` (secondary on dark), `--warm-deep #4A2D1D` (accent text on warm), `--cohort-soft #F3E3D5` (secondary on clay-dark).
+Accent rule: clay appears only on small labels, list ticks, link underlines, and icons — never as a fill on large areas. No gradients on type, no neon, no bright blocks.
 
 ## Typography
 
-- **Display**: EB Garamond 500/600 (+ italic) — headlines, pull lines, FAQ questions, brand moments. Italic carries the second voice ("the judgment line").
-- **Body/UI**: Hanken Grotesk 400–700 — body, buttons, labels. Generous line-height (1.65–1.8) for French copy.
-- Fluid `clamp()` scales; h1 caps at 4.1rem. `text-wrap: balance` on headings.
+- **Display**: Fraunces 400/500 (+ italic) — hero, section headlines, card titles, FAQ questions, the pricing line. Oversized, tight leading, negative tracking.
+- **Body / UI**: Inter 400–600 — body, buttons, eyebrows, lists. Eyebrows are small uppercase with wide `0.22em` tracking — the contrast against huge headlines is the whole aesthetic.
+- Fluid `clamp()` scales: hero `2.6 → 5rem`, section headings `2.1 → 3.4rem`, body ~`1.125rem` at `line-height 1.7`.
 
-## Brand laws
+## Layout
 
-- Papers, cards, placards, labels in scenes stay **blank or illegible** (hairlines/dashes only).
-- No fake scarcity, countdowns, urgency, fear, pricing, AI tool names/logos, fake outputs, stock students.
-- Numbered world labels (`01 ·`, `02 ·`, `03 ·`) are reserved for the three-room sequence only.
+- `--wrap` 1200px, `--wrap-narrow` ~760px for text-forward sections, fluid `--gutter`.
+- `--section-y` `clamp(80px, 12vw, 160px)` vertical breathing room. Alternating `--bg` / `--surface` backgrounds.
+- Large rounded media + cards (`--radius 24px`). Soft borders, no heavy shadows.
+- Phase 1 is the centerpiece: two-column intro with feature media, then a build/changes detail grid — more space and larger type than Phases 2 & 3, which sit as two subordinate side-by-side cards.
+
+## Imagery
+
+Abstract editorial CSS placeholders only — soft grain, a light-and-shadow arc, architectural lines. No people, no stock, no logos. No fabricated testimonials, client logos, metrics, or case-study outcomes.
 
 ## Motion
 
-- Desktop journey: pinned sticky section, vertical scroll translates a horizontal track (`script.js`). Activated only at ≥64em **and** `prefers-reduced-motion: no-preference`, via `.js-horizontal` on `<html>`.
-- Scroll reveals opt-in via `.js-reveal` + `[data-reveal]`; content is visible by default.
-- Ease: `cubic-bezier(0.22, 1, 0.36, 1)`. No bounce, no parallax, no wheel hijack.
+- Subtle scroll reveal (`[data-reveal]` → `.is-visible`): gentle fade + 22px rise, ~0.9s, ease `cubic-bezier(0.22, 0.61, 0.36, 1)`. Content is visible by default; JS only enhances.
+- Sticky nav gains a hairline border once scrolled. FAQ uses native `<details>` with a soft expand. No bounce, no parallax, no wheel hijack.
+- Everything collapses under `prefers-reduced-motion: reduce`.
 
 ## Components
 
-- `.btn` (clay-dark) / `.btn--inverse` (on clay) / `.btn--light` (on dark) / `.btn--small`
-- `.panel` (full-height chapter) + `.panel__inner--split` (copy/scene grid)
-- `.scene` CSS objects: `.claymark`, `.notebook`, `.tea`, `.spotlight`, `.pedestal`, `.placard`, `.loupe`, `.table`, `.scard`
-- `.qcards` notebook question cards; `.method` numbered word stairs; `.matters` ruled list
-- `.journey__progress` pill (Briefing · Musée · Studio), horizontal mode only
-- `.sticky-cta` quiet mobile bar; `.faq__item` native `<details>` accordion
+- `.btn` variants: `--solid` (charcoal), `--ghost` (outline), `--light` / `--ghost-light` (on dark panel), `--sm`.
+- `.section__heading`, `.eyebrow` (+`--accent`), `.subheading`, `.prose` (+`--center`/`--sm`/`--airy`/`--invert`).
+- `.media` blocks (`--tall`, `--feature`) with `.media__grain` / `.media__arc` / `.media__lines`.
+- `.cards` framework trio; `.subphase` subordinate phase cards; `.ticklist` (+`--cross` for "Not a fit"); `.offer` premium card with `.offer__price`; `.faq__item` accordion.
+- `.nav` sticky bar with `.nav__toggle` / `.nav__menu` for mobile.
 
-## z-index scale
+## Responsive
 
-`--z-progress: 5` → `--z-header: 20` → `--z-sticky-cta: 30` → `--z-skip: 40`
+- ≤1000px: hero, phase, audience grids stack; framework cards single-column; footer 2-col.
+- ≤760px: nav collapses to a toggle menu; footer single-column.
+- ≤520px: CTAs go full-width.

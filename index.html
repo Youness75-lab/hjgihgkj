@@ -1,406 +1,547 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AQLUMA. Programme IA pour adolescents au Maroc</title>
-  <meta name="description" content="AQLUMA est un programme en ligne pour les 13 à 17 ans au Maroc. Apprendre à utiliser l’IA avec jugement : vérifier, reformuler, expliquer et créer.">
-  <meta name="theme-color" content="#F7F4EF">
+  <title>Xperience Hub — Brand-to-growth studio for founder-led businesses</title>
+  <meta name="description" content="Xperience Hub builds brands in the right order: first the foundation that makes you credible, then the content engine that keeps you visible, then the systems that help turn attention into customers.">
+  <meta name="theme-color" content="#F4F1EC">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="AQLUMA. Programme IA pour adolescents au Maroc">
-  <meta property="og:description" content="AQLUMA est un programme en ligne pour les 13 à 17 ans au Maroc. Apprendre à utiliser l’IA avec jugement : vérifier, reformuler, expliquer et créer.">
-  <meta property="og:locale" content="fr_MA">
-  <!-- TODO: add the AQLUMA brand image once available -->
-  <!-- <meta property="og:image" content="/assets/og-aqluma.jpg"> -->
+  <meta property="og:title" content="Xperience Hub — Ready to be seen. Built to be chosen.">
+  <meta property="og:description" content="A brand-to-growth studio for founder-led premium businesses. Ready → Seen → Chosen.">
+  <meta property="og:locale" content="en">
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111417'/%3E%3Ccircle cx='32' cy='30' r='13' fill='%23C9612E'/%3E%3Crect x='18' y='46' width='28' height='4' rx='2' fill='%23F7F4EF'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231A1A1A'/%3E%3Ccircle cx='32' cy='32' r='13' fill='none' stroke='%23A85F43' stroke-width='3'/%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 <body>
 
-  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <a class="skip-link" href="#hero">Skip to content</a>
 
-  <header class="site-header">
-    <a class="brand" href="/" aria-label="AQLUMA, accueil">
-      <span class="brand__mark" aria-hidden="true"></span>
-      <span class="brand__name">AQLUMA</span>
-    </a>
-    <a class="btn btn--small" href="#recevoir" data-cta="homepage-header">Recevoir le programme</a>
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" data-nav>
+    <div class="nav__inner">
+      <a class="nav__wordmark" href="#hero" aria-label="Xperience Hub, home">Xperience Hub</a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#method">Method</a>
+        <a href="#foundation">Foundation</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn--solid btn--sm" href="#start" data-cta="nav-apply">Apply</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu" data-nav-toggle>
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__menu" id="nav-menu" data-nav-menu hidden>
+      <a href="#work">Work</a>
+      <a href="#method">Method</a>
+      <a href="#foundation">Foundation</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn--solid" href="#start" data-cta="nav-apply-mobile">Apply</a>
+    </div>
   </header>
 
-  <main id="contenu">
+  <main>
 
-    <!-- ============ 1. NEUTRAL HERO ============ -->
-    <section class="hero" aria-labelledby="hero-titre">
-      <div class="hero__inner">
-        <div class="hero__copy">
-          <h1 id="hero-titre">
-            Votre adolescent croise déjà l’IA.<br>
-            <em>AQLUMA lui apprend à l’utiliser avec&nbsp;jugement.</em>
-          </h1>
-          <p class="hero__sub">
-            Un programme en ligne pour les adolescents de 13 à 17 ans, au Maroc.<br>
-            Vérifier, reformuler, expliquer, créer.
+    <!-- ============ 1. HERO ============ -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="wrap">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow" data-reveal>Brand-to-growth studio</p>
+            <h1 id="hero-heading" class="hero__heading" data-reveal>Ready to be seen. Built to be chosen.</h1>
+            <div class="hero__sub" data-reveal>
+              <p>Most businesses do not need more marketing yet. They need the foundation that makes marketing work.</p>
+              <p>Xperience Hub builds brands in the right order: first the strategy, identity, website, and customer journey that make you credible. Then the content engine that keeps you visible. Then the systems that help turn attention into customers.</p>
+            </div>
+            <div class="hero__actions" data-reveal>
+              <a class="btn btn--solid" href="#start" data-cta="hero-apply">Apply for The Foundation</a>
+              <a class="btn btn--ghost" href="#start" data-cta="hero-call">Book a Strategy Call</a>
+            </div>
+            <p class="hero__trust" data-reveal>For founder-led premium businesses ready to compete at a higher standard. Limited capacity by application.</p>
+          </div>
+
+          <div class="hero__media" data-reveal aria-hidden="true">
+            <div class="media media--tall">
+              <span class="media__grain"></span>
+              <span class="media__arc"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. THE PROBLEM ============ -->
+    <section class="section problem" aria-labelledby="problem-heading">
+      <div class="wrap wrap--narrow">
+        <h2 id="problem-heading" class="section__heading" data-reveal>You are trying to grow on top of something unfinished.</h2>
+        <div class="prose" data-reveal>
+          <p>
+            You post.<br>
+            You boost.<br>
+            You hire someone to make content.<br>
+            You run ads and wait for the market to respond.
           </p>
-          <div class="hero__actions">
-            <a class="btn" href="#recevoir" data-cta="homepage-hero">Recevoir le programme</a>
-            <p class="hero__micro">Le jugement, pas seulement l’accès.</p>
+          <p>But attention does not fix what people find when they arrive.</p>
+          <p>
+            If the positioning is unclear, content becomes noise.<br>
+            If the brand looks amateur, ads create doubt.<br>
+            If there is no website, journey, or follow-up path, interest leaks.
+          </p>
+          <p>Most businesses are not failing because they are invisible.</p>
+          <p>They are failing because when people finally see them, the brand is not ready to be chosen.</p>
+          <p class="prose__accent">That is the problem we solve.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. THE CORE BELIEF ============ -->
+    <section class="section belief" aria-labelledby="belief-heading">
+      <div class="wrap wrap--narrow">
+        <h2 id="belief-heading" class="section__heading" data-reveal>You cannot out-post a weak foundation.</h2>
+        <div class="prose" data-reveal>
+          <p>
+            More content does not fix unclear positioning.<br>
+            More ads do not fix weak trust.<br>
+            More leads do not fix a broken customer journey.
+          </p>
+          <p>Marketing only amplifies what already exists.</p>
+          <p>
+            If the foundation is strong, visibility compounds.<br>
+            If the foundation is weak, visibility exposes the weakness faster.
+          </p>
+          <p>Before you ask the market for attention, your brand needs to be worth paying attention to.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. THE FRAMEWORK ============ -->
+    <section class="section framework" id="method" aria-labelledby="framework-heading">
+      <div class="wrap">
+        <div class="framework__head">
+          <h2 id="framework-heading" class="section__heading section__heading--center" data-reveal>Ready <span class="arrow">→</span> Seen <span class="arrow">→</span> Chosen</h2>
+          <p class="framework__subheading" data-reveal>Growth has an order.</p>
+          <div class="prose prose--center" data-reveal>
+            <p>
+              Not because it sounds neat.<br>
+              Because skipping steps creates waste.
+            </p>
           </div>
         </div>
 
-        <!-- Triptych of the three worlds: warm clay / dark museum / light studio -->
-        <div class="hero__triptych" aria-hidden="true">
-          <div class="slab slab--clay"><span class="slab__mark"></span></div>
-          <div class="slab slab--ink"><span class="slab__spot"></span></div>
-          <div class="slab slab--stone"><span class="slab__card"></span><span class="slab__card"></span></div>
-        </div>
-      </div>
-
-      <a class="hero__hint" href="#probleme">
-        <span>Entrer dans la méthode</span>
-        <span class="hero__hint-line" aria-hidden="true"></span>
-      </a>
-    </section>
-
-    <!-- ============ 2. PROBLEM SETUP ============ -->
-    <section class="problem" id="probleme" aria-labelledby="probleme-titre">
-      <div class="problem__inner">
-        <h2 id="probleme-titre" data-reveal>Le problème n’est pas l’accès.</h2>
-        <div class="problem__stack" data-reveal>
-          <p>L’accès est déjà là.</p>
-          <p>Dans les devoirs.</p>
-          <p>Dans les recherches.</p>
-          <p>Dans les résumés.</p>
-          <p>Dans les questions posées trop vite.</p>
-        </div>
-        <p class="problem__pull" data-reveal>
-          Mais un devoir très propre, obtenu très vite, ne veut pas toujours dire
-          qu’un adolescent a compris.
-        </p>
-        <p class="problem__close" data-reveal>
-          Ce qui manque souvent, ce n’est pas l’outil.<br>
-          <strong>C’est la méthode.</strong>
-        </p>
-      </div>
-    </section>
-
-    <!-- ============ 3–8. THE JOURNEY (horizontal on desktop, chapters on mobile) ============ -->
-    <section class="journey" id="parcours" aria-label="Les trois espaces AQLUMA">
-      <div class="journey__pin">
-
-        <ol class="journey__progress" aria-label="Progression du parcours">
-          <li data-world="briefing"><span class="journey__dot" aria-hidden="true"></span>Briefing</li>
-          <li data-world="musee"><span class="journey__dot" aria-hidden="true"></span>Musée</li>
-          <li data-world="studio"><span class="journey__dot" aria-hidden="true"></span>Studio</li>
+        <ol class="cards" role="list">
+          <li class="card" data-reveal>
+            <span class="card__num">01</span>
+            <h3 class="card__title">Ready</h3>
+            <p>We build the foundation: positioning, offer clarity, messaging, identity, website, and customer journey.</p>
+            <p class="card__line">You become credible.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__num">02</span>
+            <h3 class="card__title">Seen</h3>
+            <p>We keep the brand visible through content, reels, campaign assets, publishing, and ad creative.</p>
+            <p class="card__line">You become familiar.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__num">03</span>
+            <h3 class="card__title">Chosen</h3>
+            <p>We connect visibility to conversion through paid acquisition, landing pages, CRM, follow-up, sales systems, and retention.</p>
+            <p class="card__line">You become easier to choose.</p>
+          </li>
         </ol>
 
-        <div class="journey__track">
+        <div class="framework__closing prose prose--center" data-reveal>
+          <p>
+            You cannot be chosen before you are seen.<br>
+            You should not try to be seen before you are ready.
+          </p>
+          <p class="prose__accent">Most clients start with The Foundation.</p>
+        </div>
+      </div>
+    </section>
 
-          <!-- Panel 1 · Axis transition -->
-          <div class="panel panel--axis">
-            <div class="panel__inner">
-              <p class="axis__line" data-reveal>Trois espaces.<br>Une méthode.</p>
-              <p class="axis__support" data-reveal>
-                <span class="axis__arrow" aria-hidden="true"></span>
-                Faites défiler pour traverser AQLUMA.
+    <!-- ============ 5. PHASE 1 — THE FOUNDATION ============ -->
+    <section class="section phase1" id="foundation" aria-labelledby="phase1-heading">
+      <div class="wrap">
+        <div class="phase1__intro">
+          <div class="phase1__copy">
+            <p class="eyebrow eyebrow--accent" data-reveal>Ready</p>
+            <h2 id="phase1-heading" class="phase1__heading" data-reveal>The first build before everything else.</h2>
+            <div class="prose" data-reveal>
+              <p>The Foundation is a premium fixed-scope engagement for businesses that need to look, sound, and operate at the level they want to compete.</p>
+              <p>
+                It is not a logo project.<br>
+                It is not a social media package.<br>
+                It is not a website refresh with nicer colors.
               </p>
+              <p class="prose__accent">It is the commercial base layer of your brand.</p>
             </div>
           </div>
-
-          <!-- Panel 2 · World 1: Briefing Parents — intro -->
-          <section class="panel panel--briefing" data-world-start="briefing" aria-labelledby="briefing-titre">
-            <div class="panel__inner panel__inner--split">
-              <div class="panel__copy">
-                <p class="world-label">01&nbsp;·&nbsp;Briefing Parents</p>
-                <h2 id="briefing-titre" data-reveal>Pas besoin d’être expert en&nbsp;IA.</h2>
-                <p class="panel__body" data-reveal>
-                  Votre rôle n’est pas de connaître tous les outils.<br>
-                  Votre rôle, c’est de poser les bonnes questions.
-                </p>
-              </div>
-              <!-- Warm clay room: tea glass, notebook, clay mark -->
-              <div class="scene scene--briefing" aria-hidden="true">
-                <span class="claymark"></span>
-                <span class="notebook"><i></i><i></i><i></i></span>
-                <span class="tea"><i class="tea__glass"></i><i class="tea__saucer"></i></span>
-              </div>
+          <div class="phase1__media" data-reveal aria-hidden="true">
+            <div class="media media--feature">
+              <span class="media__grain"></span>
+              <span class="media__lines"></span>
             </div>
-          </section>
+          </div>
+        </div>
 
-          <!-- Panel 3 · World 1: question cards -->
-          <div class="panel panel--briefing panel--cards">
-            <div class="panel__inner">
-              <ul class="qcards" role="list">
-                <li class="qcard" data-reveal>Tu peux me l’expliquer avec tes&nbsp;mots&nbsp;?</li>
-                <li class="qcard" data-reveal>Qu’est-ce que tu as vérifié&nbsp;?</li>
-                <li class="qcard" data-reveal>Quelle partie vient de&nbsp;toi&nbsp;?</li>
-              </ul>
-              <p class="panel__closing" data-reveal>
-                Le Briefing Parents donne des repères simples pour accompagner sans jargon,
-                sans panique, et sans transformer la maison en salle de classe.
+        <div class="phase1__detail">
+          <div class="phase1__build" data-reveal>
+            <h3 class="subheading">What we build</h3>
+            <ul class="ticklist" role="list">
+              <li>Market and competitor research</li>
+              <li>Positioning and offer clarity</li>
+              <li>Messaging and brand voice</li>
+              <li>Visual identity and creative direction</li>
+              <li>Website or landing page</li>
+              <li>Customer journey</li>
+              <li>Basic lead capture</li>
+              <li>Basic sales path</li>
+              <li>Content direction for the next stage</li>
+            </ul>
+          </div>
+
+          <div class="phase1__changes" data-reveal>
+            <h3 class="subheading">What changes</h3>
+            <div class="prose">
+              <p>Before The Foundation, your business may feel scattered, unclear, inconsistent, or below the standard of the service you actually deliver.</p>
+              <p>After The Foundation, you have a brand that is clear, credible, and ready to be seen.</p>
+              <p>
+                Your website has a purpose.<br>
+                Your message has a point.<br>
+                Your content has a direction.<br>
+                Your marketing has something solid underneath it.
               </p>
+              <p class="prose__accent">This is where serious brands start.</p>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
 
-          <!-- Panel 4 · Corridor: warm → dark -->
-          <div class="panel panel--corridor panel--warm-to-dark">
-            <div class="panel__inner">
-              <p class="corridor__line" data-reveal>Puis vient une autre question.</p>
-              <p class="corridor__line corridor__line--accent" data-reveal>
-                Face à une réponse d’IA, comment savoir ce qui tient vraiment&nbsp;?
-              </p>
-            </div>
-          </div>
+    <!-- ============ 6 & 7. SECONDARY PHASES ============ -->
+    <section class="section phases-sub" id="work" aria-label="The Visibility Engine and The Growth System">
+      <div class="wrap">
+        <div class="subphase__grid">
 
-          <!-- Panel 5 · World 2: Musée — intro -->
-          <section class="panel panel--musee" data-world-start="musee" aria-labelledby="musee-titre">
-            <div class="panel__inner panel__inner--split">
-              <div class="panel__copy">
-                <p class="world-label">02&nbsp;·&nbsp;Musée AQLUMA des Erreurs&nbsp;IA</p>
-                <h2 id="musee-titre" data-reveal>
-                  Une réponse peut être convaincante.<br>
-                  <em>Et rester incorrecte.</em>
-                </h2>
-                <p class="panel__body" data-reveal>
-                  Le ton sûr n’est pas une preuve.<br>
-                  Une source affichée n’est pas toujours une source vérifiée.<br>
-                  Un chiffre précis peut manquer de fondement.
-                </p>
-              </div>
-              <!-- Dark museum room: pedestal, blank placard under spotlight, loupe -->
-              <div class="scene scene--musee" aria-hidden="true">
-                <span class="spotlight"></span>
-                <span class="pedestal"></span>
-                <span class="placard"><i></i><i></i><i></i></span>
-                <span class="loupe"><i></i></span>
-              </div>
+          <!-- Phase 2 -->
+          <article class="subphase" data-reveal>
+            <p class="eyebrow eyebrow--accent">Seen</p>
+            <h2 class="subphase__heading">Once the foundation is built, the brand cannot go quiet.</h2>
+            <div class="prose prose--sm">
+              <p>The Visibility Engine is the monthly system that keeps your brand active, visible, and recognizable.</p>
+              <p>This is where we turn the foundation into consistent market presence.</p>
             </div>
-          </section>
+            <h3 class="subheading subheading--sm">What it can include</h3>
+            <ul class="ticklist ticklist--sm" role="list">
+              <li>Reels and short-form video</li>
+              <li>Social posts and carousels</li>
+              <li>Captions and content calendar</li>
+              <li>Publishing support</li>
+              <li>Basic community support</li>
+              <li>Static and video ad creative</li>
+              <li>Campaign assets</li>
+              <li>Creative direction</li>
+            </ul>
+            <div class="prose prose--sm">
+              <p>This is not random posting.</p>
+              <p>It is the rhythm that keeps your brand in the market after the foundation is built.</p>
+            </div>
+          </article>
 
-          <!-- Panel 6 · World 2: method words -->
-          <div class="panel panel--musee panel--method">
-            <div class="panel__inner">
-              <ol class="method" role="list">
-                <li data-reveal>Observer.</li>
-                <li data-reveal>Questionner.</li>
-                <li data-reveal>Vérifier.</li>
-                <li data-reveal>Corriger.</li>
-              </ol>
-              <p class="panel__closing" data-reveal>
-                Au Musée AQLUMA, l’adolescent apprend à séparer
-                ce qui rassure de ce qui prouve.
-              </p>
+          <!-- Phase 3 -->
+          <article class="subphase" data-reveal>
+            <p class="eyebrow eyebrow--accent">Chosen</p>
+            <h2 class="subphase__heading">Visibility needs somewhere to go.</h2>
+            <div class="prose prose--sm">
+              <p>Once people are paying attention, the next question is simple:</p>
+              <p class="prose__accent">What happens next?</p>
+              <p>The Growth System connects visibility to the commercial infrastructure behind the business.</p>
             </div>
-          </div>
-
-          <!-- Panel 7 · Corridor: dark → light -->
-          <div class="panel panel--corridor panel--dark-to-light">
-            <div class="panel__inner">
-              <p class="corridor__line" data-reveal>
-                Quand on sait vérifier, on peut commencer à construire.
-              </p>
+            <h3 class="subheading subheading--sm">What it can include</h3>
+            <ul class="ticklist ticklist--sm" role="list">
+              <li>Paid acquisition</li>
+              <li>Landing pages and funnels</li>
+              <li>CRM setup</li>
+              <li>Lead routing</li>
+              <li>WhatsApp and email follow-up</li>
+              <li>Booking systems</li>
+              <li>Sales pipeline</li>
+              <li>Onboarding flows</li>
+              <li>Retention systems</li>
+              <li>Reporting and optimization</li>
+            </ul>
+            <div class="prose prose--sm">
+              <p>We do not promise guaranteed revenue.</p>
+              <p>We build the system that gives attention a better chance to turn into action.</p>
             </div>
-          </div>
-
-          <!-- Panel 8 · World 3: Studio — intro -->
-          <section class="panel panel--studio" data-world-start="studio" aria-labelledby="studio-titre">
-            <div class="panel__inner panel__inner--split">
-              <div class="panel__copy">
-                <p class="world-label">03&nbsp;·&nbsp;Studio AQLUMA</p>
-                <h2 id="studio-titre" data-reveal>
-                  Pas seulement des réponses.<br>
-                  <em>Un projet qu’il apprend à expliquer.</em>
-                </h2>
-                <p class="panel__body" data-reveal>
-                  Au Studio, l’adolescent apprend à reformuler, comparer,
-                  créer et présenter avec ses mots.
-                </p>
-                <p class="panel__body" data-reveal>
-                  Il travaille sur des exercices guidés et un mini-projet
-                  construit à partir de ce qu’il aime.
-                </p>
-              </div>
-              <!-- Light studio room: structured table of blank cards -->
-              <div class="scene scene--studio" aria-hidden="true">
-                <span class="table"></span>
-                <span class="scard scard--a"></span>
-                <span class="scard scard--b"></span>
-                <span class="scard scard--c"></span>
-                <span class="scard scard--d"></span>
-              </div>
-            </div>
-          </section>
-
-          <!-- Panel 9 · World 3: what matters -->
-          <div class="panel panel--studio panel--matters">
-            <div class="panel__inner">
-              <h3 class="matters__title" data-reveal>Ce qui compte</h3>
-              <ul class="matters" role="list">
-                <li data-reveal>Comment c’est construit.</li>
-                <li data-reveal>Ce qui a été vérifié.</li>
-                <li data-reveal>Ce qui a changé.</li>
-                <li data-reveal>Ce qu’il a compris.</li>
-              </ul>
-              <p class="panel__closing panel__closing--motto" data-reveal>Créer avant de recopier.</p>
-            </div>
-          </div>
-
-          <!-- Panel 10 · Exit line -->
-          <div class="panel panel--exit">
-            <div class="panel__inner">
-              <p class="axis__line" data-reveal>De l’accès au jugement.</p>
-            </div>
-          </div>
+          </article>
 
         </div>
       </div>
     </section>
 
-    <!-- ============ 9. SYNTHESIS ============ -->
-    <section class="synthesis" aria-labelledby="synthese-titre">
-      <div class="synthesis__inner">
-        <div class="synthesis__chips" aria-hidden="true">
-          <span class="chip chip--clay"></span>
-          <span class="chip chip--ink"></span>
-          <span class="chip chip--stone"></span>
-        </div>
-        <h2 id="synthese-titre" data-reveal>Trois mondes.<br>Une méthode.</h2>
-        <p class="synthesis__lead" data-reveal>
-          AQLUMA aide les adolescents à passer de l’accès à l’IA au jugement.
-        </p>
-        <ul class="synthesis__list" role="list">
-          <li data-reveal>Ils apprennent à vérifier avant de croire.</li>
-          <li data-reveal>À reformuler avec leurs mots.</li>
-          <li data-reveal>À expliquer sans l’écran.</li>
-          <li data-reveal>À créer sans simplement recopier.</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ 10. FIRST COHORT ============ -->
-    <section class="cohort" id="cohorte" aria-labelledby="cohorte-titre">
-      <div class="cohort__inner">
-        <h2 id="cohorte-titre" data-reveal>La première cohorte AQLUMA</h2>
-        <div class="cohort__copy" data-reveal>
-          <p>AQLUMA est un programme en ligne pour les 13 à 17 ans, au Maroc.</p>
+    <!-- ============ 8. WHY THE ORDER MATTERS ============ -->
+    <section class="section order" aria-labelledby="order-heading">
+      <div class="wrap wrap--narrow">
+        <h2 id="order-heading" class="section__heading" data-reveal>Skip a stage, and the system leaks.</h2>
+        <div class="prose prose--airy" data-reveal>
+          <p>Skip Ready, and content points people toward an unclear brand.</p>
+          <p>Skip Seen, and the brand disappears after the launch.</p>
+          <p>Skip Chosen, and attention arrives with no follow-up, no path, and no system to convert it.</p>
+          <p>Each stage protects the investment in the one before it.</p>
           <p>
-            Pour la première cohorte, nous gardons un groupe de 15 adolescents
-            afin de suivre le travail avec attention.
+            The Foundation makes you credible.<br>
+            The Visibility Engine keeps you familiar.<br>
+            The Growth System makes the demand easier to capture.
           </p>
-          <p class="cohort__why">
-            Ce n’est pas pour créer de la rareté.<br>
-            C’est un choix pédagogique.
-          </p>
-          <p>
-            Dans un petit groupe, chaque adolescent peut pratiquer, montrer son travail,
-            recevoir des retours, puis reprendre avec plus de méthode.
-          </p>
-        </div>
-
-        <ul class="cohort__facts" role="list" data-reveal>
-          <li>Programme en ligne</li>
-          <li>13 à 17 ans</li>
-          <li>Maroc</li>
-          <li>15 adolescents</li>
-          <li>Suivi avec attention</li>
-        </ul>
-
-        <div class="cohort__cta" data-reveal>
-          <a class="btn btn--inverse" href="#recevoir" data-cta="homepage-cohort">Recevoir le programme</a>
-          <p class="cta-support">
-            Écrivez <strong>ADO</strong> en message privé. On vous envoie le programme
-            et les prochaines étapes, simplement.
+          <p>That is the work.</p>
+          <p class="prose__accent order__cadence">
+            Ready. Seen. Chosen.<br>
+            In that order.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- ============ 11. FAQ ============ -->
-    <section class="faq" aria-labelledby="faq-titre">
-      <div class="faq__inner">
-        <h2 id="faq-titre" data-reveal>Questions fréquentes</h2>
+    <!-- ============ 9. WHO IT'S FOR ============ -->
+    <section class="section audience" aria-labelledby="audience-heading">
+      <div class="wrap">
+        <h2 id="audience-heading" class="section__heading" data-reveal>Built for brands that are better than they look.</h2>
+        <p class="audience__lead prose" data-reveal>This is for founder-led businesses that have real quality, real ambition, and a brand presence that does not yet match the standard of the business.</p>
 
-        <details class="faq__item" name="faq" data-reveal>
-          <summary><h3>Qu’est-ce qu’AQLUMA exactement&nbsp;?</h3><span class="faq__icon" aria-hidden="true"></span></summary>
-          <p>
-            Un programme en ligne pour les adolescents de 13 à 17 ans, au Maroc.
-            On y pratique une méthode d’usage de l’IA&nbsp;: vérifier, reformuler,
-            expliquer, créer, présenter et protéger.
-          </p>
-        </details>
+        <div class="audience__cols">
+          <div class="audience__col" data-reveal>
+            <h3 class="subheading">Best fit</h3>
+            <ul class="ticklist" role="list">
+              <li>Aesthetic, dental, and cosmetic clinics</li>
+              <li>Private healthcare and wellness brands</li>
+              <li>Real estate developers and premium agencies</li>
+              <li>Boutique hotels, riads, and hospitality brands</li>
+              <li>Serious restaurants and destination concepts</li>
+              <li>High-ticket service businesses</li>
+              <li>Founder-led brands ready to compete above their category</li>
+            </ul>
+          </div>
+          <div class="audience__col audience__col--not" data-reveal>
+            <h3 class="subheading">Not a fit</h3>
+            <ul class="ticklist ticklist--cross" role="list">
+              <li>Businesses shopping for the cheapest option</li>
+              <li>Brands that only want posts</li>
+              <li>Businesses that only need a logo</li>
+              <li>Companies looking for a generic social media manager</li>
+              <li>People expecting guaranteed leads or sales</li>
+              <li>Founders who want to skip strategy and jump straight to content</li>
+              <li>Businesses not ready to raise their standard</li>
+            </ul>
+          </div>
+        </div>
 
-        <details class="faq__item" name="faq" data-reveal>
-          <summary><h3>Est-ce une école de programmation&nbsp;?</h3><span class="faq__icon" aria-hidden="true"></span></summary>
-          <p>
-            Non. AQLUMA n’apprend pas à coder une IA. Le programme apprend
-            à mieux utiliser les outils avec jugement.
-          </p>
-        </details>
-
-        <details class="faq__item" name="faq" data-reveal>
-          <summary><h3>Est-ce que les parents doivent être experts&nbsp;?</h3><span class="faq__icon" aria-hidden="true"></span></summary>
-          <p>
-            Non. Votre rôle n’est pas de connaître tous les outils.
-            Votre rôle est de poser les bonnes questions.
-          </p>
-        </details>
-
-        <details class="faq__item" name="faq" data-reveal>
-          <summary><h3>Pourquoi 15 adolescents&nbsp;?</h3><span class="faq__icon" aria-hidden="true"></span></summary>
-          <p>
-            C’est un choix pédagogique. Pratiquer, expliquer, recevoir des retours
-            et reprendre son travail demande du temps.
-          </p>
-        </details>
-
-        <details class="faq__item" name="faq" data-reveal>
-          <summary><h3>Comment recevoir les détails&nbsp;?</h3><span class="faq__icon" aria-hidden="true"></span></summary>
-          <p>
-            Écrivez ADO en message privé. On vous envoie le programme
-            et les prochaines étapes, simplement.
-          </p>
-        </details>
+        <div class="audience__closing prose" data-reveal>
+          <p>We are not trying to work with everyone.</p>
+          <p class="prose__accent">That is the point.</p>
+        </div>
       </div>
     </section>
 
-    <!-- ============ 12. FINAL CTA ============ -->
-    <section class="final" id="recevoir" aria-labelledby="final-titre">
-      <div class="final__inner">
-        <h2 id="final-titre" data-reveal>
-          La réponse arrive vite.<br>
-          <em>La méthode doit arriver avec.</em>
-        </h2>
-        <p class="final__copy" data-reveal>
-          Si la méthode vous parle, écrivez-nous.<br>
-          C’est une conversation, pas un engagement.
-        </p>
-        <div class="final__cta" data-reveal>
-          <a class="btn btn--light" href="#recevoir" data-cta="homepage-final">Recevoir le programme</a>
-          <p class="cta-support">
-            Écrivez <strong>ADO</strong> en message privé. On vous envoie le programme
-            et les prochaines étapes, simplement.
-          </p>
+    <!-- ============ 10. START HERE ============ -->
+    <section class="section start" id="start" aria-labelledby="start-heading">
+      <div class="wrap">
+        <div class="offer" data-reveal>
+          <div class="offer__head">
+            <p class="eyebrow eyebrow--accent">Start here</p>
+            <h2 id="start-heading" class="offer__heading">The Foundation</h2>
+            <p class="offer__subheading">The starting point for brands that are not ready to waste more marketing.</p>
+          </div>
+
+          <div class="offer__body">
+            <div class="prose">
+              <p>The Foundation is a fixed-scope build designed to make your business clear, credible, and ready for visibility.</p>
+              <p>It gives your brand the strategy, identity, website, messaging, and customer journey it needs before you invest deeper into content, ads, or growth systems.</p>
+            </div>
+
+            <p class="offer__price">Foundation Builds start at 35,000 MAD.</p>
+
+            <div class="prose">
+              <p>Final scope depends on where your business is starting from and what needs to be built before visibility makes sense.</p>
+              <p>
+                No vague retainers.<br>
+                No endless discovery.<br>
+                No decorative branding.<br>
+                A clear build with a clear purpose.
+              </p>
+            </div>
+
+            <div class="offer__actions">
+              <a class="btn btn--solid" href="#start" data-cta="offer-apply">Apply for The Foundation</a>
+              <a class="btn btn--ghost" href="#start" data-cta="offer-call">Book a Strategy Call</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 11. FINAL CTA ============ -->
+    <section class="section-flush final" aria-labelledby="final-heading">
+      <div class="final__panel">
+        <div class="wrap wrap--narrow">
+          <h2 id="final-heading" class="final__heading" data-reveal>Stop growing in the wrong order.</h2>
+          <div class="prose prose--invert" data-reveal>
+            <p>If your business is better than it looks, the next move is not more content.</p>
+            <p>
+              It is not another boosted post.<br>
+              It is not another freelancer.<br>
+              It is not another disconnected tactic.
+            </p>
+            <p>The next move is to build the foundation that makes every future marketing effort stronger.</p>
+            <p>
+              Apply for The Foundation.<br>
+              If we are the right fit, we will show you what needs to be built first.
+            </p>
+          </div>
+          <div class="final__actions" data-reveal>
+            <a class="btn btn--light" href="#start" data-cta="final-apply">Apply for The Foundation</a>
+            <a class="btn btn--ghost-light" href="#start" data-cta="final-call">Book a Strategy Call</a>
+          </div>
+          <p class="final__support" data-reveal>Applications are reviewed for fit. We only take on brands we are confident we can elevate.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 12. FAQ ============ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="wrap wrap--narrow">
+        <h2 id="faq-heading" class="section__heading" data-reveal>Frequently asked</h2>
+
+        <div class="faq__list">
+          <details class="faq__item" name="faq" data-reveal>
+            <summary><span class="faq__q">Why do we start with The Foundation?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__a prose prose--sm">
+              <p>Because content, ads, and CRM only work properly when there is a clear brand underneath them.</p>
+              <p>The Foundation makes your business credible, positioned, and ready to be seen before you spend more trying to get attention.</p>
+            </div>
+          </details>
+
+          <details class="faq__item" name="faq" data-reveal>
+            <summary><span class="faq__q">Can we start with content only?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__a prose prose--sm">
+              <p>Sometimes, but only if your foundation is already strong.</p>
+              <p>If your positioning, identity, website, and customer journey are not ready, content will only create polished noise. We will tell you honestly where you should start.</p>
+            </div>
+          </details>
+
+          <details class="faq__item" name="faq" data-reveal>
+            <summary><span class="faq__q">Do you build websites?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__a prose prose--sm">
+              <p>Yes. A website or landing page is part of The Foundation when needed.</p>
+              <p>We do not treat it as a standalone design task. It is part of the larger system that makes your business credible and ready for visibility.</p>
+            </div>
+          </details>
+
+          <details class="faq__item" name="faq" data-reveal>
+            <summary><span class="faq__q">Do you create content after Phase 1?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__a prose prose--sm">
+              <p>Yes.</p>
+              <p>After The Foundation, clients can continue into The Visibility Engine, our monthly system for reels, posts, captions, publishing, and ad creative.</p>
+            </div>
+          </details>
+
+          <details class="faq__item" name="faq" data-reveal>
+            <summary><span class="faq__q">Do you run ads?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__a prose prose--sm">
+              <p>Ad creative is part of The Visibility Engine.</p>
+              <p>Full paid acquisition is part of The Growth System for selected clients who are ready for that stage.</p>
+              <p>We do not recommend running ads into a weak foundation.</p>
+            </div>
+          </details>
+
+          <details class="faq__item" name="faq" data-reveal>
+            <summary><span class="faq__q">Do you set up CRM?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__a prose prose--sm">
+              <p>Yes, but not as the first step for most clients.</p>
+              <p>CRM, lead routing, follow-up, and sales systems belong in The Growth System after the brand is ready and visible.</p>
+            </div>
+          </details>
+
+          <details class="faq__item" name="faq" data-reveal>
+            <summary><span class="faq__q">Do you guarantee leads or sales?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__a prose prose--sm">
+              <p>No.</p>
+              <p>We build the foundation, visibility, and systems that improve your ability to be trusted, remembered, and chosen. Results also depend on your offer, market, pricing, sales process, and execution.</p>
+            </div>
+          </details>
+
+          <details class="faq__item" name="faq" data-reveal>
+            <summary><span class="faq__q">How long does The Foundation take?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__a prose prose--sm">
+              <p>Most Foundation Builds take a few weeks, depending on scope.</p>
+              <p>We define the timeline before the project begins so expectations are clear from the start.</p>
+            </div>
+          </details>
+
+          <details class="faq__item" name="faq" data-reveal>
+            <summary><span class="faq__q">Who is this best for?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__a prose prose--sm">
+              <p>Founder-led premium businesses that know their current brand presence does not match the quality of their actual work.</p>
+              <p>Especially clinics, private healthcare, wellness, real estate, hospitality, restaurants, and high-ticket service businesses.</p>
+            </div>
+          </details>
+
+          <details class="faq__item" name="faq" data-reveal>
+            <summary><span class="faq__q">What happens after I apply?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__a prose prose--sm">
+              <p>We review your application for fit.</p>
+              <p>If there is a match, we schedule a strategy call, diagnose where your brand currently stands, and define the right scope for The Foundation.</p>
+              <p>If we are not the right fit, we will tell you directly.</p>
+            </div>
+          </details>
         </div>
       </div>
     </section>
 
   </main>
 
-  <footer class="site-footer">
-    <p class="site-footer__line">AQLUMA. <em>Le jugement, pas seulement l’accès.</em></p>
-  </footer>
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" aria-labelledby="footer-heading">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <p id="footer-heading" class="footer__wordmark">Xperience Hub</p>
+          <p class="footer__tagline">Brand-to-growth studio for founder-led businesses.</p>
+          <p class="footer__framework">Framework: Ready <span class="arrow">→</span> Seen <span class="arrow">→</span> Chosen</p>
+        </div>
 
-  <!-- Quiet sticky CTA, mobile only, appears after the hero -->
-  <div class="sticky-cta" hidden>
-    <a class="btn btn--small" href="#recevoir" data-cta="homepage-sticky">Recevoir le programme</a>
-  </div>
+        <div class="footer__col">
+          <a class="btn btn--solid btn--sm" href="#start" data-cta="footer-apply">Apply for The Foundation</a>
+          <a class="footer__link footer__link--secondary" href="#start" data-cta="footer-call">Book a Strategy Call</a>
+        </div>
+
+        <nav class="footer__col" aria-label="Footer">
+          <p class="footer__label">Navigation</p>
+          <ul class="footer__nav" role="list">
+            <li><a href="#work">Work</a></li>
+            <li><a href="#method">Method</a></li>
+            <li><a href="#foundation">Foundation</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#start">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col">
+          <p class="footer__label">Locations</p>
+          <p class="footer__locations">Tangier · Tetouan · North Morocco · Worldwide</p>
+        </div>
+      </div>
+    </div>
+  </footer>
 
 </body>
 </html>

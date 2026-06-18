@@ -6,28 +6,32 @@ brand
 
 ## Users
 
-Parents in Morocco, mostly arriving on mobile from Instagram and paid ads, often seeing AQLUMA for the first time. Their job: understand quickly what AQLUMA is, who it is for, why their adolescent (13–17) needs it, and what to do next. Emotional goal: calm trust, clarity, quiet premium confidence — never fear, shame, hype or urgency.
+Founders and decision-makers of premium, founder-led businesses — aesthetic/dental/cosmetic clinics, private healthcare and wellness, real estate developers and premium agencies, boutique hotels and riads, serious restaurants, and high-ticket service brands. They arrive knowing their current brand presence does not match the quality of their actual work. Their job: understand quickly what Xperience Hub does, why order matters (foundation before visibility before growth), whether they are a fit, and how to apply. Emotional goal: calm, confident, expensive — the reassurance of a high-end studio, never hype or urgency.
 
 ## Product Purpose
 
-AQLUMA is a premium online educational program ("programme en ligne") for adolescents aged 13–17 in Morocco. It teaches method and judgment in the use of AI: verify, reformulate, explain, create, present, protect. The homepage is both a cinematic brand flagship and a conversion-focused landing page. Success = a parent understands the offer and clicks "Recevoir le programme" (writes ADO in private message).
+Xperience Hub is a brand-to-growth studio that builds brands in the right order: **Ready → Seen → Chosen**. First The Foundation (strategy, identity, website, customer journey) that makes a business credible; then The Visibility Engine (content, reels, ad creative) that keeps it visible; then The Growth System (paid acquisition, CRM, funnels, follow-up) that helps turn attention into customers. The homepage is a premium editorial flagship and a conversion page. Success = a qualified founder understands the offer and clicks **Apply for The Foundation** (or Book a Strategy Call).
 
 ## Brand Personality
 
-Calm, crafted, judicious. Brand line: "AQLUMA. Le jugement, pas seulement l'accès." Three narrative worlds: Briefing Parents (warm clay room), Musée AQLUMA des Erreurs IA (dark museum room, elegant forensic, never scary), Studio AQLUMA (light studio room, disciplined creation). Luxury-pacing references in principle only: Cartier Watches & Wonders (immersive universes), Sen Knife (object-led craft), Bulgari Eclettica (layered reveal), ESPN long-form (scroll narrative), Flabbergast (bold clarity, direct conversion).
+Calm, confident, minimal, expensive. A high-end editorial design studio, not a local agency, SaaS product, or content-creator page. Core lines: "Ready to be seen. Built to be chosen." and "You cannot out-post a weak foundation." Phase 1 (The Foundation) is the centerpiece of the offer; Phases 2 and 3 are deliberately subordinate. Pricing is stated plainly once: **Foundation Builds start at 35,000 MAD.**
 
 ## Anti-references
 
-Generic education landing pages. Fake scarcity ("places limitées"), countdowns, urgency mechanics, fear-mongering, hype. Fake testimonials, statistics, screenshots, AI tool logos or names, readable fake AI outputs, stock photos of students, identifiable minors. Banned phrases: "Votre ado utilise déjà l'IA", "maîtriser l'IA", "l'IA ment", "mieux que l'école". No promises of grades, school results, certificates, pricing, unconfirmed dates.
+Generic agency landing pages; people-pointing-at-laptops stock; marketing clichés; neon, gradients, bright color blocks; bouncy/playful motion. No fake testimonials, client logos, invented metrics, or fabricated case-study results. No guaranteed-leads/sales promises (explicitly disclaimed in the FAQ).
+
+## Copy law
+
+The homepage copy is fixed and used verbatim — headings, eyebrows, subheadings, body, bullets, CTA labels, the pricing line, and FAQ. Layout, styling, spacing, placeholder imagery, and micro-interactions are the only things generated. Every section is kept; none merged or dropped.
 
 ## Design Principles
 
-1. Clarity beats beauty; accessibility beats motion; conversion beats mystery.
-2. Object-led storytelling: blank cards, placards, clay marks, spotlights — papers and labels stay blank or illegible (brand law).
-3. The visitor walks through AQLUMA: neutral → warm trust → dark verification → light creation → practical conversion.
-4. Honest smallness: the 15-adolescent first cohort is a pedagogical choice, never scarcity.
-5. Mobile is primary; the desktop horizontal journey is a progressive enhancement.
+1. One idea per section; generous whitespace; disciplined asymmetry.
+2. Strong contrast between oversized serif headlines and small uppercase eyebrows — that contrast is the aesthetic.
+3. Warm-neutral stone palette with a single restrained clay accent used sparingly.
+4. Abstract editorial placeholders only — no people, no stock, no logos.
+5. Subtle motion only; mobile is first-class and must preserve hierarchy and spacing rhythm.
 
 ## Accessibility & Inclusion
 
-Real HTML, one h1, logical heading order, keyboard navigation, visible focus, skip link, accessible FAQ, alt text or aria-hidden on decoration, contrast ≥ 4.5:1 (checked especially in the dark Musée section), never rely on color alone. prefers-reduced-motion disables horizontal motion and falls back to the vertical accessible layout. Fast on mid-range mobile: small JS, no WebGL, no heavy 3D, no autoplay video, no aggressive scroll hijack.
+Real HTML, one h1, logical heading order, keyboard navigation, visible focus, skip link, accessible native `<details>` FAQ, `aria-hidden` on decorative media, contrast-checked neutrals and accent, never color alone. `prefers-reduced-motion: reduce` disables reveals and transitions. Fast on mid-range mobile: small JS, no WebGL, no heavy 3D, no autoplay video, no scroll hijack.

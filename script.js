@@ -1,177 +1,90 @@
-/* AQLUMA homepage — progressive enhancements only.
-   Without JS the page is a fully readable vertical document. */
-(() => {
+/* Xperience Hub — homepage progressive enhancements only.
+   Without JS the page remains a fully readable vertical document. */
+
+(function () {
   "use strict";
 
-  /* -----------------------------------------------------------------
-     CTA configuration.
-     Preferred production value: WhatsApp deep link with prefilled ADO,
-     e.g. "https://wa.me/2126XXXXXXXX?text=ADO"
-     Until configured, CTAs anchor to the final section (#recevoir).
-  ------------------------------------------------------------------ */
-  const ADO_CTA_URL = "TODO_ADD_WHATSAPP_OR_INSTAGRAM_LINK";
+  var prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  if (!ADO_CTA_URL.startsWith("TODO")) {
-    for (const link of document.querySelectorAll("a[data-cta]")) {
-      link.href = ADO_CTA_URL;
-      link.target = "_blank";
-      link.rel = "noopener";
-    }
+  /* ---------------------------------------------------------
+     1. Scroll reveal — gentle fade / rise as sections enter
+     --------------------------------------------------------- */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll("[data-reveal]"));
+
+  if (prefersReduced || !("IntersectionObserver" in window)) {
+    revealEls.forEach(function (el) { el.classList.add("is-visible"); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+
+    revealEls.forEach(function (el) { io.observe(el); });
   }
 
-  const motionOK = window.matchMedia("(prefers-reduced-motion: no-preference)");
-  const desktop = window.matchMedia("(min-width: 64em)");
-
-  /* -----------------------------------------------------------------
-     Horizontal journey (desktop + motion OK).
-     The wrapper gets extra height; the inner pin is sticky; vertical
-     scroll progress translates the horizontal track. Native scrolling
-     is preserved — no wheel hijacking.
-  ------------------------------------------------------------------ */
-  const journey = document.querySelector(".journey");
-  const track = document.querySelector(".journey__track");
-  const progressItems = Array.from(
-    document.querySelectorAll(".journey__progress [data-world]")
-  );
-  const worldStarts = Array.from(
-    document.querySelectorAll("[data-world-start]")
-  );
-
-  let horizontalOn = false;
-  let maxShift = 0;
-  let worldEdges = [];
-  let ticking = false;
-
-  function measure() {
-    if (!horizontalOn) return;
-    journey.style.height = "";
-    track.style.transform = "translate3d(0,0,0)";
-    maxShift = Math.max(0, track.scrollWidth - window.innerWidth);
-    journey.style.height = `${maxShift + window.innerHeight}px`;
-    worldEdges = worldStarts.map((el) => ({
-      world: el.dataset.worldStart,
-      left: el.offsetLeft,
-    }));
-    render();
+  /* ---------------------------------------------------------
+     2. Sticky nav — hairline border once scrolled past the top
+     --------------------------------------------------------- */
+  var nav = document.querySelector("[data-nav]");
+  if (nav) {
+    var onScroll = function () {
+      nav.classList.toggle("is-stuck", window.scrollY > 8);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
   }
 
-  function render() {
-    if (!horizontalOn) return;
-    const start = journey.offsetTop;
-    const shift = Math.min(maxShift, Math.max(0, window.scrollY - start));
-    track.style.transform = `translate3d(${-shift}px, 0, 0)`;
+  /* ---------------------------------------------------------
+     3. Mobile menu toggle
+     --------------------------------------------------------- */
+  var toggle = document.querySelector("[data-nav-toggle]");
+  var menu = document.querySelector("[data-nav-menu]");
 
-    // progress indicator: active world = last one whose panel has reached
-    // the middle of the viewport
-    const probe = shift + window.innerWidth * 0.5;
-    let active = null;
-    for (const edge of worldEdges) {
-      if (probe >= edge.left) active = edge.world;
-    }
-    for (const item of progressItems) {
-      const isActive = item.dataset.world === active;
-      item.classList.toggle("is-active", isActive);
-      if (isActive) item.setAttribute("aria-current", "step");
-      else item.removeAttribute("aria-current");
-    }
-  }
+  if (nav && toggle && menu) {
+    var setOpen = function (open) {
+      if (open) {
+        nav.setAttribute("data-nav-open", "");
+        menu.hidden = false;
+      } else {
+        nav.removeAttribute("data-nav-open");
+        menu.hidden = true;
+      }
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    };
 
-  function onScroll() {
-    if (ticking) return;
-    ticking = true;
-    requestAnimationFrame(() => {
-      ticking = false;
-      render();
+    toggle.addEventListener("click", function () {
+      setOpen(!nav.hasAttribute("data-nav-open"));
+    });
+
+    // Close after choosing a destination.
+    menu.addEventListener("click", function (e) {
+      if (e.target.closest("a")) setOpen(false);
+    });
+
+    window.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.hasAttribute("data-nav-open")) setOpen(false);
     });
   }
 
-  function enableHorizontal() {
-    if (horizontalOn || !journey || !track) return;
-    horizontalOn = true;
-    document.documentElement.classList.add("js-horizontal");
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", measure);
-    measure();
-  }
+  /* ---------------------------------------------------------
+     4. CTA wiring
+     All [data-cta] links share one destination. Set APPLY_URL
+     (an application form, WhatsApp link, mailto, etc.) to route
+     every Apply / Strategy Call button at once. Until set, the
+     buttons anchor to the offer section (#start).
+     --------------------------------------------------------- */
+  var APPLY_URL = ""; // e.g. "https://wa.me/2126XXXXXXXX" or "https://forms.gle/..."
 
-  function disableHorizontal() {
-    if (!horizontalOn) return;
-    horizontalOn = false;
-    document.documentElement.classList.remove("js-horizontal");
-    window.removeEventListener("scroll", onScroll);
-    window.removeEventListener("resize", measure);
-    journey.style.height = "";
-    track.style.transform = "";
-    for (const item of progressItems) {
-      item.classList.remove("is-active");
-      item.removeAttribute("aria-current");
-    }
-  }
-
-  function syncMode() {
-    if (desktop.matches && motionOK.matches) enableHorizontal();
-    else disableHorizontal();
-  }
-
-  desktop.addEventListener("change", syncMode);
-  motionOK.addEventListener("change", syncMode);
-  syncMode();
-
-  /* -----------------------------------------------------------------
-     Scroll reveals. Content is visible by default; the .js-reveal class
-     opts in to the animated entrance only when motion is allowed.
-  ------------------------------------------------------------------ */
-  if (motionOK.matches && "IntersectionObserver" in window) {
-    document.documentElement.classList.add("js-reveal");
-    const io = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-in");
-            io.unobserve(entry.target);
-          }
-        }
-      },
-      { threshold: 0.15, rootMargin: "0px 0px -5% 0px" }
-    );
-    for (const el of document.querySelectorAll("[data-reveal]")) io.observe(el);
-  }
-
-  /* -----------------------------------------------------------------
-     Quiet sticky CTA (mobile only via CSS): shows once the hero has
-     been scrolled past, hides while the final CTA or footer is on
-     screen so it never doubles a visible button.
-  ------------------------------------------------------------------ */
-  const sticky = document.querySelector(".sticky-cta");
-  const hero = document.querySelector(".hero");
-  const finalSection = document.getElementById("recevoir");
-  const cohortCta = document.querySelector(".cohort__cta");
-
-  if (sticky && hero && finalSection && "IntersectionObserver" in window) {
-    let heroGone = false;
-    const endTargets = new Map();
-
-    const update = () => {
-      const endVisible = [...endTargets.values()].some(Boolean);
-      sticky.hidden = !(heroGone && !endVisible);
-    };
-
-    new IntersectionObserver(
-      ([entry]) => {
-        heroGone = !entry.isIntersecting;
-        update();
-      },
-      { rootMargin: "-15% 0px 0px 0px" }
-    ).observe(hero);
-
-    const endObserver = new IntersectionObserver(
-      (entries) => {
-        for (const e of entries) endTargets.set(e.target, e.isIntersecting);
-        update();
-      },
-      { threshold: 0.05 }
-    );
-    endObserver.observe(finalSection);
-    if (cohortCta) endObserver.observe(cohortCta);
+  if (APPLY_URL) {
+    document.querySelectorAll("a[data-cta]").forEach(function (a) {
+      a.setAttribute("href", APPLY_URL);
+      a.setAttribute("target", "_blank");
+      a.setAttribute("rel", "noopener");
+    });
   }
 })();
