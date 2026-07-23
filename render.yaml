@@ -1,0 +1,22 @@
+# Déploiement en un clic sur Render (https://render.com) — plan gratuit.
+#
+# Mode démo : la base SQLite vit dans /tmp (disque éphémère du plan gratuit).
+# À chaque redémarrage du service, les migrations et les données de démo sont
+# réappliquées automatiquement. Pour une vraie mise en production, utilisez un
+# plan avec disque persistant et montez DATABASE_PATH dessus (voir crm/README.md).
+services:
+  - type: web
+    name: xperience-crm-demo
+    runtime: node
+    plan: free
+    rootDir: crm
+    branch: claude/crm-immobilier-phase1-leads-xy76yb
+    buildCommand: npm ci && npm run build
+    startCommand: npm run start:demo
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATABASE_PATH
+        value: /tmp/crm-demo.db
+      - key: SESSION_SECRET
+        generateValue: true

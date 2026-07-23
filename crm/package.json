@@ -10,6 +10,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "start:demo": "tsx scripts/setup.ts && next start",
     "lint": "eslint src",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
