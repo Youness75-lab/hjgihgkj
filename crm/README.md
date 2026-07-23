@@ -15,13 +15,20 @@ Interface mobile-first, sombre et premium, en français, construite autour de la
 
 ## Installation
 
+Prérequis : **Node.js 20 ou plus récent** (vérifiez avec `node --version`).
+
 ```bash
 cd crm
 npm install
-cp .env.example .env        # ajustez SESSION_SECRET en production
-npm run db:migrate          # crée data/crm.db et applique les migrations
+npm run setup               # crée .env, applique les migrations, insère les données de démo
+npm run dev                 # http://localhost:3000 — connexion : admin@demo.crm / demo1234
+```
+
+`npm run setup -- --no-seed` fait la même chose sans les données de démo (production) ; créez
+alors votre compte avec :
+
+```bash
 npm run db:create-user -- "Votre Nom" vous@exemple.com motdepasse admin
-npm run dev                 # http://localhost:3000
 ```
 
 ### Données de démonstration (optionnel)
