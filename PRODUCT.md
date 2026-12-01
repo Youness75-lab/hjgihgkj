@@ -1,33 +1,35 @@
-# Product
+# Xperience Hub — Product & Positioning
 
-## Register
+## Brand
+Xperience Hub — **A Market-Ready Studio**.
 
-brand
+## Core positioning
+Xperience Hub helps founder-led premium businesses become credible before they scale visibility, stay consistent once they are ready, and build the systems that turn attention into growth. Built first for premium clinics.
 
-## Users
+## Signature framework
+**Ready → Seen → Chosen.** Three phases, in sequence. Each one earns the next.
 
-Parents in Morocco, mostly arriving on mobile from Instagram and paid ads, often seeing AQLUMA for the first time. Their job: understand quickly what AQLUMA is, who it is for, why their adolescent (13–17) needs it, and what to do next. Emotional goal: calm trust, clarity, quiet premium confidence — never fear, shame, hype or urgency.
+- **Ready** — Become worth being seen. (Phase 1: The Foundation)
+- **Seen** — Stay visible to the right people, on-brand. (Phase 2: The Visibility Engine)
+- **Chosen** — Convert attention into clients. (Phase 3: The Growth System)
 
-## Product Purpose
+## Core belief
+> You cannot out-post a weak foundation.
 
-AQLUMA is a premium online educational program ("programme en ligne") for adolescents aged 13–17 in Morocco. It teaches method and judgment in the use of AI: verify, reformulate, explain, create, present, protect. The homepage is both a cinematic brand flagship and a conversion-focused landing page. Success = a parent understands the offer and clicks "Recevoir le programme" (writes ADO in private message).
+## Primary offer
+**The Foundation** — a 4–5 week market-readiness build. The entry point to every engagement.
 
-## Brand Personality
+## Diagnostic
+Every engagement starts with a **Market Readiness Score** across six dimensions:
+Position · Perception · Platform · Presence · Path · Pipeline.
+The first three decide Ready, the fourth Seen, the last two Chosen.
 
-Calm, crafted, judicious. Brand line: "AQLUMA. Le jugement, pas seulement l'accès." Three narrative worlds: Briefing Parents (warm clay room), Musée AQLUMA des Erreurs IA (dark museum room, elegant forensic, never scary), Studio AQLUMA (light studio room, disciplined creation). Luxury-pacing references in principle only: Cartier Watches & Wonders (immersive universes), Sen Knife (object-led craft), Bulgari Eclettica (layered reveal), ESPN long-form (scroll narrative), Flabbergast (bold clarity, direct conversion).
+## CTAs
+- **Primary (dominant):** Apply for The Foundation → `/apply`
+- **Secondary:** Get Your Market Readiness Score → `/diagnostic`
 
-## Anti-references
+## Copy law
+The homepage copy is fixed and provided by the client. **Do not rewrite, summarise, shorten, or reorder it.** No fake testimonials, client logos, awards, case studies, or generic agency claims. Formatting and layout only.
 
-Generic education landing pages. Fake scarcity ("places limitées"), countdowns, urgency mechanics, fear-mongering, hype. Fake testimonials, statistics, screenshots, AI tool logos or names, readable fake AI outputs, stock photos of students, identifiable minors. Banned phrases: "Votre ado utilise déjà l'IA", "maîtriser l'IA", "l'IA ment", "mieux que l'école". No promises of grades, school results, certificates, pricing, unconfirmed dates.
-
-## Design Principles
-
-1. Clarity beats beauty; accessibility beats motion; conversion beats mystery.
-2. Object-led storytelling: blank cards, placards, clay marks, spotlights — papers and labels stay blank or illegible (brand law).
-3. The visitor walks through AQLUMA: neutral → warm trust → dark verification → light creation → practical conversion.
-4. Honest smallness: the 15-adolescent first cohort is a pedagogical choice, never scarcity.
-5. Mobile is primary; the desktop horizontal journey is a progressive enhancement.
-
-## Accessibility & Inclusion
-
-Real HTML, one h1, logical heading order, keyboard navigation, visible focus, skip link, accessible FAQ, alt text or aria-hidden on decoration, contrast ≥ 4.5:1 (checked especially in the dark Musée section), never rely on color alone. prefers-reduced-motion disables horizontal motion and falls back to the vertical accessible layout. Fast on mid-range mobile: small JS, no WebGL, no heavy 3D, no autoplay video, no aggressive scroll hijack.
+## Positioning guardrails
+Xperience Hub is **not** a social-media agency, **not** a generic branding agency, **not** a web-design shop, and **not** a content-subscription business. It is a premium, diagnostic-led, market-readiness studio.
